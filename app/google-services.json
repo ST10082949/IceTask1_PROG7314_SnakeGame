@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "498009291610",
+    "project_id": "icetask1-62568",
+    "storage_bucket": "icetask1-62568.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498009291610:android:dc48bb17a18620afb4d163",
+        "android_client_info": {
+          "package_name": "student.projects.icetask1_snakegame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASoDvsSsurIVy8QRnLGYmckIO-zHVxXcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:498009291610:android:34179c56574ea679b4d163",
+        "android_client_info": {
+          "package_name": "student.projects.icetask1_snakegame_st10082949"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyASoDvsSsurIVy8QRnLGYmckIO-zHVxXcE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
